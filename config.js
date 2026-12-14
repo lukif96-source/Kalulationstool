@@ -3,6 +3,6 @@
 // Der publishable key ist öffentlich und darf hier stehen.
 // Den secret key bzw. service_role key NIE hier eintragen.
 window.SOLPRO_CONFIG = {
-  supabaseUrl: 'https://DEIN-PROJEKT.supabase.co',
-  supabaseKey: 'sb_publishable_DEIN-SCHLUESSEL'
+  supabaseUrl: 'https://jjlxpxebbggyacllvtqz.supabase.co',
+  supabaseKey: 'sb_publishable_2uugwT62Sqe3U3HnrjmUpA_wzwoT7NA'
 };
